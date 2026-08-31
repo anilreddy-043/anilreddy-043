@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Seelam+Anil+Reddy;Data+Scientist+%7C+AI+Engineer;Fresher+in+Experience;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Seelam+Anil+Reddy;Data+Scientist+%7C+AI+Engineer;Fresher;" alt="Typing SVG" />
 </h1>
 
 <h3 align="center">🚀 B.Tech Graduate in Computer Science & Engineering | Aspiring Data Scientist| Hyderabad, India</h3>
