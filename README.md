@@ -72,6 +72,12 @@ src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif">
 - Developed a basic chatbot using Python and NLP concepts.
 
 ---
+## 📊 GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=anilreddy-043&theme=tokyonight&hide_border=true" height="165" />
+</p>
+---
 ## 🤝 Connect With Me
 
 <p align="left">
@@ -94,7 +100,7 @@ src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif">
 
 ---
 ## 🎯 Career Objective
-
+---
 To start my career as a Data Scientist or Machine Learning Engineer where I can apply my technical knowledge, continuously learn new technologies, and contribute to solving real-world problems.
 
 
