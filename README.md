@@ -99,10 +99,6 @@ src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif">
 </p>
 
 ---
-## 🎯 Career Objective
----
-To start my career as a Data Scientist or Machine Learning Engineer where I can apply my technical knowledge, continuously learn new technologies, and contribute to solving real-world problems.
-
 
 <p align="center">
   <i>"Torture the data, and it will confess to anything."</i><br/>
