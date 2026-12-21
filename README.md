@@ -1,110 +1,123 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Seelam+Anil+Reddy;Data+Scientist+%7C+AI+Engineer;Fresher;" alt="Typing SVG" />
-</h1>
+<!-- HEADER -->
+<h1 align="center">Hi 👋, I'm Anil Reddy</h1>
 
-<h3 align="center">🚀 B.Tech Graduate in Computer Science & Engineering | Aspiring Data Scientist| Hyderabad, India</h3>
+<h3 align="center">
+Aspiring Data Scientist | Data Analyst | Python Developer
+</h3>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Experience-Fresher-brightgreen?style=flat" />
-  <img src="https://img.shields.io/badge/Focus-AI%20Agents%20%26%20LLMs-blue?style=flat" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-success?style=flat" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Data+Scientist;Machine+Learning+Enthusiast;Python+Developer;Turning+Data+into+Insights" />
 </p>
 
-<img align="right" alt="Data science" width="380"
-src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif">
+---
 
-🚀 Passionate about Data Science, Machine Learning, and Artificial Intelligence
+## 👨‍💻 About Me
 
-- 🎓 Completed B.Tech in Computer Science & Engineering
-- 📊 Skilled in Python, SQL, Pandas, NumPy, and Data Analysis
-- 🤖 Interested in Machine Learning and AI applications
-- 🌱 Currently learning Data Science, Deep Learning, and Generative AI
-- 💻 Building projects to strengthen problem-solving and analytical skills
-- 📈 Interested in transforming data into meaningful insights
-- 🔍 Open to internships and entry-level opportunities in Data Science and AI
-- 📍 Hyderabad, India
-- 📫 Reach me at: **anilreddyseelam118@gmail.com*
+- 🎓 B.Tech Computer Science and Engineering Graduate (2026)
+- 📊 Aspiring Data Scientist
+- 🐍 Interested in Python Development
+- 🤖 Passionate about Machine Learning and Artificial Intelligence
+- 📈 Interested in Data Analytics and Predictive Modeling
+- 💡 Building real-world projects using Python and Machine Learning
+- 🚀 Continuously learning new technologies
 
 ---
 
 ## 🛠️ Technical Skills
 
 ### Programming Languages
-- Python
-- SQL
-- Java (Basics)
-- R Programming
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>
 
 ### Data Science & Machine Learning
-- Pandas
-- NumPy
-- Matplotlib
-- Scikit-Learn
-- Machine Learning
+<p>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+</p>
 
-### Databases
-- MySQL
-- Oracle SQL
-
-### Tools
-- Jupyter Notebook
-- Git & GitHub
-- VS Code
-- Tableau
-
----
-
-## 📈 Contribution Graph
-
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=anilreddy-043&theme=tokyo-night&hide_border=true)](https://github.com/anilreddy-043)
+### Tools & Technologies
+<p>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-### 📊 Customer Churn Analysis
-- Performed data cleaning, EDA, and visualization.
-- Built predictive models to identify customer churn.
+### 📊 Data Science Projects
 
-### ✈️ Flight Price Prediction
-- Analyzed airline data and built ML models to predict flight prices.
+- Google Play Store App Analysis
+- E-Commerce Customer Review Analysis
+- Restaurant Rating Prediction
+- Smartphone Price Specification Analysis
+- Indian Job Market Analysis
+- Used Car Price Prediction
+- Sales Prediction Using Python
 
-### 🤖 AI Chatbot
-- Developed a basic chatbot using Python and NLP concepts.
+### 🤖 Machine Learning & Deep Learning
+
+- Iris Flower Classification
+- Fraud Detection System
+- Cat and Dog Classification using CNN
+- Data Center Cooling Failure Prediction using ANN
+- Inspection Camera Drift Guard
+- PatchCore Surface Anomaly Detection
 
 ---
-## 📊 GitHub Statistics
+
+## 📈 GitHub Statistics
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=anilreddy-043&theme=tokyonight&hide_border=true" height="165" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=anilreddy-043&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anilreddy-043&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
----
-## 🤝 Connect With Me
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/anil-reddy-seelam-797bba371/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://www.kaggle.com/seelamanilreddy" target="_blank">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
-  </a>
-  <a href="anilreddyseelam118@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/anilreddy-043" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="tel:+91 6303986483" target="_blank">
-  <img src="https://img.shields.io/badge/Phone-%2B91%206303986483-25D366?style=for-the-badge&logo=phone&logoColor=white" />
+---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+<img src="https://streak-stats.demolab.com/?user=anilreddy-043&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+
+<a href="https://www.linkedin.com/in/anil-reddy-seelam/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
 </a>
+
+<a href="https://github.com/anilreddy-043">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+</a>
+
 </p>
 
 ---
 
-<p align="center">
-  <i>"Torture the data, and it will confess to anything."</i><br/>
-  <b>— Seelam Anil Reddy</b>
-</p>
+## 👀 Profile Visitors
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+<img src="https://komarev.com/ghpvc/?username=anilreddy-043&label=Profile%20Views&color=blue&style=for-the-badge"/>
 </p>
+
+---
+
+<h3 align="center">
+⭐ Thanks for visiting my GitHub Profile!
+</h3>
+
+<h4 align="center">
+Building | Learning | Exploring | Growing 🚀
+</h4>
