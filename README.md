@@ -1,158 +1,126 @@
-<!-- ================================= -->
-<!-- ANIL REDDY - GITHUB PROFILE README -->
-<!-- ================================= -->
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Seelam+Anil+Reddy;Data+Scientist+%7C+AI+Engineer;Fresher;" alt="Typing SVG" />
+</h1>
 
-<h1 align="center">Hi 👋, I'm Anil Reddy</h1>
-
-<h3 align="center">
-  Aspiring Data Scientist | Data Analyst | Python Developer
-</h3>
-
+<h3 align="center">🚀 B.Tech Graduate in Computer Science & Engineering | Aspiring Data Scientist| Hyderabad, India</h3>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Data+Scientist;Python+%7C+SQL+%7C+Power+BI;Turning+Data+Into+Insights" alt="Typing SVG" />
+  <img src="https://img.shields.io/badge/Experience-Fresher-brightgreen?style=flat" />
+  <img src="https://img.shields.io/badge/Focus-AI%20Agents%20%26%20LLMs-blue?style=flat" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-success?style=flat" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE%20VIEWS&color=00C9A7&style=for-the-badge" alt="Profile views"/>
-</p>
+<img align="right" alt="Data science" width="380"
+src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif">
 
----
+🚀 Passionate about Data Science, Machine Learning, and Artificial Intelligence
 
-## 👨‍💻 About Me
-
-<p align="center">
-  Hello! I'm <b>Anil Reddy</b>, a Computer Science Engineering graduate
-  from Hyderabad, India.
-</p>
-
-<p align="center">
-  I'm passionate about Data Science, Data Analytics, Python programming,
-  and solving real-world problems using data.
-</p>
-
-- 🎓 B.Tech in Computer Science Engineering
+- 🎓 Completed B.Tech in Computer Science & Engineering
+- 📊 Skilled in Python, SQL, Pandas, NumPy, and Data Analysis
+- 🤖 Interested in Machine Learning and AI applications
+- 🌱 Currently learning Data Science, Deep Learning, and Generative AI
+- 💻 Building projects to strengthen problem-solving and analytical skills
+- 📈 Interested in transforming data into meaningful insights
+- 🔍 Open to internships and entry-level opportunities in Data Science and AI
 - 📍 Hyderabad, India
-- 📅 Graduation Year: 2026
-- 📊 Interested in Data Science and Data Analytics
-- 🐍 Programming with Python
-- 🗄️ SQL for database management
-- 📈 Learning data visualization with Power BI
-- 🎯 Career Goal: Become a Data Scientist
+- 📫 Reach me at: **anilreddyseelam118@gmail.com*
 
 ---
 
 ## 🛠️ Technical Skills
 
 ### Programming Languages
+- Python
+- SQL
+- Java (Basics)
+- R Programming
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java" />
-</p>
-
-### Data Analytics & Visualization
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-</p>
-
-### Database
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
-
-### Tools & Technologies
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
-
----
-
-## 📚 Currently Learning
-
-- Data Science
+### Data Science & Machine Learning
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-Learn
 - Machine Learning
-- Exploratory Data Analysis (EDA)
-- Python Libraries
-- SQL Queries
-- Power BI Dashboards
-- Statistics for Data Science
+
+### Databases
+- MySQL
+- Oracle SQL
+
+### Tools
+- Jupyter Notebook
+- Git & GitHub
+- VS Code
+- Tableau
 
 ---
 
-## 🚀 My Projects
+## 📈 Contribution Graph
 
-<!-- Add your real projects and GitHub repository links here -->
-
-<p align="center">
-  <b>My Data Science & Data Analytics Projects</b>
-</p>
-
-| Project | Description | Technologies |
-|---|---|---|
-| Project 1 | Add your project description | Python, Pandas |
-| Project 2 | Add your project description | SQL, Excel |
-| Project 3 | Add your project description | Power BI |
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=anilreddy-043&theme=tokyo-night&hide_border=true)](https://github.com/anilreddy-043)
 
 ---
 
+## 🚀 Projects
+
+### 📊 Customer Churn Analysis
+- Performed data cleaning, EDA, and visualization.
+- Built predictive models to identify customer churn.
+
+### ✈️ Flight Price Prediction
+- Analyzed airline data and built ML models to predict flight prices.
+
+### 🤖 AI Chatbot
+- Developed a basic chatbot using Python and NLP concepts.
+
+---
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" alt="GitHub Stats"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=anilreddy-043&theme=tokyonight&hide_border=true" height="165" />
 </p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight" alt="GitHub Streak"/>
-</p>
-
 ---
 
-## 🐍 Contribution Activity
+🐍 Contribution Snake</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation"/>
+  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
 </p>
 
----
-
-## 🔗 Connect With Me
+<h2 align="center">📬 Let's Connect</h2>
 
 <p align="center">
+  <a href="YOUR_LINKEDIN_URL">LinkedIn</a> |
+  <a href="mailto:YOUR_EMAIL">Email</a> |
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">GitHub</a>
+</p>
 
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/anil-reddy-seelam-797bba371/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <a href="https://www.kaggle.com/seelamanilreddy" target="_blank">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
   </a>
-
-</p>
-
----
-
-## 💡 My Career Goal
-
-I want to build a career in Data Science and Data Analytics.
-I am continuously improving my technical skills and working on
-projects to gain practical experience.
-
-<p align="center">
-  <b>Learning Every Day | Building Projects | Growing Together 🚀</b>
+  <a href="anilreddyseelam118@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/anilreddy-043" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="tel:+91 6303986483" target="_blank">
+  <img src="https://img.shields.io/badge/Phone-%2B91%206303986483-25D366?style=for-the-badge&logo=phone&logoColor=white" />
+</a>
 </p>
 
 ---
 
 <p align="center">
-  ⭐ Thank you for visiting my GitHub profile! ⭐
+  <i>"Torture the data, and it will confess to anything."</i><br/>
+  <b>— Seelam Anil Reddy</b>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
 </p>
