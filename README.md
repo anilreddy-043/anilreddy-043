@@ -72,12 +72,23 @@ src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif">
 - Developed a basic chatbot using Python and NLP concepts.
 
 ---
-## 📊 GitHub Statistics
+
+<h2 align="center">📊 GitHub Activity</h2>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=anilreddy-043&theme=tokyonight&hide_border=true" height="165" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=anilreddy-043&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+  
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=anilreddy-043&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p>
----
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=anilreddy-043&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E75B6,50:6A5ACD,100:00D9FF&height=120&section=footer&text=Build%20%E2%80%A2%20Analyze%20%E2%80%A2%20Learn%20%E2%80%A2%20Improve&fontSize=24&fontColor=ffffff&fontAlignY=68" width="100%" alt="Build, Analyze, Learn, Improve"/>
+</p>
+
 
 🐍 Contribution Snake</h2>
 
@@ -86,12 +97,6 @@ src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif">
 </p>
 
 <h2 align="center">📬 Let's Connect</h2>
-
-<p align="center">
-  <a href="YOUR_LINKEDIN_URL">LinkedIn</a> |
-  <a href="mailto:YOUR_EMAIL">Email</a> |
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">GitHub</a>
-</p>
 
 
 ## 🤝 Connect With Me
@@ -109,18 +114,22 @@ src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif">
   <a href="https://github.com/anilreddy-043" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="tel:+91 6303986483" target="_blank">
-  <img src="https://img.shields.io/badge/Phone-%2B91%206303986483-25D366?style=for-the-badge&logo=phone&logoColor=white" />
-</a>
 </p>
 
 ---
 
-<p align="center">
-  <i>"Torture the data, and it will confess to anything."</i><br/>
-  <b>— Seelam Anil Reddy</b>
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+</p>
+
+
+<p align="center">
+  <b>Have an opportunity or a project idea?</b><br/><br/>
+  <p align="center">
+  <i>"Torture the data, and it will confess to anything."</i><br/>
+  <b>— Seelam Anil Reddy</b>
+  </p>
+</p>
+  <a href="mailto:chavansantoshnarayan@gmail.com"><img src="https://img.shields.io/badge/Let's%20Connect-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Let's Connect"/></a>
 </p>
