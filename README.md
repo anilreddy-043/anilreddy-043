@@ -27,7 +27,7 @@ src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif">
 - 🌱 Currently learning Data Science, Deep Learning, and Generative AI
 - 💻 Building projects to strengthen problem-solving and analytical skills
 - 📈 Interested in transforming data into meaningful insights
-- 🔍 Open to internships and entry-level opportunities in Data Science and AI
+- 🔍 Open to internships and Entry-Level Full-Time Roles 
 - 📍 Hyderabad, India
 - 📫 Reach me at: **anilreddyseelam118@gmail.com*
 
@@ -37,9 +37,9 @@ I build **end-to-end machine learning projects**, from data cleaning and EDA to 
 
 | | |
 |---|---|
-| 🎓 **Education** | B.Sc. Mathematics, Statistics & Computer Science, Osmania University |
+| 🎓 **Education** | B-Tech. Mathematics, Statistics & Computer Science and Engineering, Jawaharlal Nehru Technological University Hyderabad |
 | 🧪 **Training** | Practical Data Science training, Naresh IT, Ameerpet, Hyderabad |
-| 🌱 **Currently learning** | SQL and Power BI |
+| 🌱 **Currently learning and exploring** | Advanced Machine Learning & Deep Learning | Generative AI and Large Language Models (LLMs) | NLP and Computer Vision | Model Deployment using FastAPI and Docker | MLOps and End-to-End AI Projects
 | 🎯 **Open to** | Full-time roles and internships |
 | 📍 **Location** | India |
 
