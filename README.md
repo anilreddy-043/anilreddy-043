@@ -52,7 +52,7 @@ I build **end-to-end machine learning projects**, from data cleaning and EDA to 
       <p align="center">An end-to-end machine learning application for transaction fraud prediction and monitoring.</p>
       <p align="center"><b>Transaction data</b> → <b>ML model</b> → <b>Fraud probability</b> → <b>FastAPI</b> → <b>React dashboard</b> → <b>Prediction history</b></p>
       <p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React"/> <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/DVC-13ADC7?style=flat-square&logo=dvc&logoColor=white" alt="DVC"/></p>
-      <p align="center"><a href="https://github.com/chavansantosh/Store-Fraud-Detection-System"><img src="https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Code"/></a></p>
+      <p align="center"><a href="https://github.com/anilreddy-043/Fraud-Detection-Store-System"><img src="https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Code"/></a></p>
     </td>
   </tr>
   <tr>
