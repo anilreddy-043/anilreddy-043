@@ -63,6 +63,9 @@ I build **end-to-end machine learning projects**, from data cleaning and EDA to 
         <li>30 and 60 minute forecasts</li>
         <li>Preprocessing and feature engineering</li>
         <li>Dashboard with history and cooling alerts</li>
+         <p align="center"><a href="https://github.com/anilreddy-043/Data-Center-Cooling-Failure_ANN"><img src="https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Code"/></a></p>
+    </td>
+  </tr>
       </ul>
       <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/> <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React"/></p>
     </td>
@@ -87,7 +90,7 @@ I build **end-to-end machine learning projects**, from data cleaning and EDA to 
         <li>Training and evaluation</li>
       </ul>
       <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/> <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras"/> <img src="https://img.shields.io/badge/RNN-6A5ACD?style=flat-square" alt="RNN"/> <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white" alt="Google Colab"/></p>
-      <p><a href="https://github.com/chavansantosh/Movie_Review_Sentiment_Analysis"><img src="https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Code"/></a></p>
+      <p><a href="https://github.com/anilreddy-043/Deep_Learning_Practicals-/tree/main/Movie_Review_Sentiment_Analysis_LSTM"><img src="https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Code"/></a></p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">♻️ Waste Wise AI <sub>In development</sub></h3>
@@ -98,7 +101,7 @@ I build **end-to-end machine learning projects**, from data cleaning and EDA to 
         <li>Waste reduction recommendations</li>
       </ul>
       <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Machine%20Learning-6A5ACD?style=flat-square" alt="Machine Learning"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React"/> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL"/></p>
-      <p><a href="https://github.com/chavansantosh/WASTE_WISE_AI"><img src="https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Code"/></a></p>
+      <p><a href="https://github.com/anilreddy-043/WasteWise_AI"><img src="https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Code"/></a></p>
     </td>
   </tr>
 </table>
