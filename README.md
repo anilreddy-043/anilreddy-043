@@ -289,6 +289,8 @@ I build **end-to-end machine learning projects**, from data cleaning and EDA to 
   </p>
 
 
-</p>
-  <a href="mailto:chavansantoshnarayan@gmail.com"><img src="https://img.shields.io/badge/Let's%20Connect-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Let's Connect"/></a>
+<p align="center">
+  <a href="mailto:anilreddyseelam118@gmail.com">
+    <img src="https://img.shields.io/badge/Let's%20Connect-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Let's Connect"/>
+  </a>
 </p>
