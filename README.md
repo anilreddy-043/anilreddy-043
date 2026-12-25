@@ -88,7 +88,7 @@ I build **end-to-end machine learning projects**, from data cleaning and EDA to 
       </p>
     </td>
 
-    <td width="50%" valign="top">
+  <td width="50%" valign="top">
       <h3 align="center">📈 ModelGuard AI</h3>
       <p>A machine learning model monitoring system using hotel booking demand data.</p>
       <ul>
@@ -130,7 +130,7 @@ I build **end-to-end machine learning projects**, from data cleaning and EDA to 
       </p>
     </td>
 
-    <td width="50%" valign="top">
+   <td width="50%" valign="top">
       <h3 align="center">♻️ WasteWise AI <sub>In Development</sub></h3>
       <p>An AI-powered waste management and inventory analysis application.</p>
       <ul>
