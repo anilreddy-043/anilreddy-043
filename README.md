@@ -63,7 +63,6 @@ I build **end-to-end machine learning projects**, from data cleaning and EDA to 
         <li>30 and 60 minute forecasts</li>
         <li>Preprocessing and feature engineering</li>
         <li>Dashboard with history and cooling alerts</li>
-         <p align="center"><a href="https://github.com/anilreddy-043/Data-Center-Cooling-Failure_ANN"><img src="https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Code"/></a></p>
     </td>
   </tr>
       </ul>
@@ -109,7 +108,7 @@ I build **end-to-end machine learning projects**, from data cleaning and EDA to 
 <p align="center">
   <a href="https://github.com/chavansantosh/Data-Science-Projects"><img src="https://img.shields.io/badge/Data%20Science%20Projects-0E75B6?style=for-the-badge&logo=github&logoColor=white" alt="Data Science Projects"/></a>
   <a href="https://github.com/chavansantosh/Data-Analysis-Project"><img src="https://img.shields.io/badge/Data%20Analysis%20Projects-0E75B6?style=for-the-badge&logo=github&logoColor=white" alt="Data Analysis Projects"/></a>
-  <a href="https://github.com/chavansantosh/python_daily_task"><img src="https://img.shields.io/badge/Python%20Daily%20Tasks-0E75B6?style=for-the-badge&logo=github&logoColor=white" alt="Python Daily Tasks"/></a>
+  <a href="[https://github.com/chavansantosh/python_daily_task](https://github.com/anilreddy-043/Python_daily_task)"><img src="https://img.shields.io/badge/Python%20Daily%20Tasks-0E75B6?style=for-the-badge&logo=github&logoColor=white" alt="Python Daily Tasks"/></a>
   <a href="https://github.com/chavansantosh/python-it-lab"><img src="https://img.shields.io/badge/Python%20IT%20Lab-0E75B6?style=for-the-badge&logo=github&logoColor=white" alt="Python IT Lab"/></a>
 </p>
 
