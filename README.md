@@ -50,68 +50,126 @@ I build **end-to-end machine learning projects**, from data cleaning and EDA to 
     <td colspan="2">
       <h3 align="center">⭐ Store Fraud Detection System</h3>
       <p align="center">An end-to-end machine learning application for transaction fraud prediction and monitoring.</p>
-      <p align="center"><b>Transaction data</b> → <b>ML model</b> → <b>Fraud probability</b> → <b>FastAPI</b> → <b>React dashboard</b> → <b>Prediction history</b></p>
-      <p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React"/> <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/DVC-13ADC7?style=flat-square&logo=dvc&logoColor=white" alt="DVC"/></p>
-      <p align="center"><a href="https://github.com/anilreddy-043/Fraud-Detection-Store-System"><img src="https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Code"/></a></p>
+      <p align="center"><b>Transaction Data → ML Model → Fraud Probability → FastAPI → React Dashboard → Prediction History</b></p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+      </p>
+      <p align="center">
+        <a href="https://github.com/anilreddy-043/Fraud-Detection-Store-System">
+          <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
+        </a>
+      </p>
     </td>
   </tr>
+
   <tr>
     <td width="50%" valign="top">
       <h3 align="center">🧊 Data Center Cooling Failure Prediction Using ANN</h3>
-      <p>Forecasts future server inlet temperatures from sensor data.</p>
+      <p>Forecasts future server inlet temperatures using data center sensor data.</p>
       <ul>
-        <li>30 and 60 minute forecasts</li>
-        <li>Preprocessing and feature engineering</li>
-        <li>Dashboard with history and cooling alerts</li>
-    </td>
-  </tr>
+        <li>30-minute and 60-minute forecasts</li>
+        <li>Data preprocessing and feature engineering</li>
+        <li>ANN model development</li>
+        <li>Dashboard with prediction history and cooling alerts</li>
       </ul>
-      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/> <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React"/></p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+        <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+        <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white"/>
+      </p>
     </td>
+
     <td width="50%" valign="top">
       <h3 align="center">📈 ModelGuard AI</h3>
-      <p>Machine learning model monitoring on hotel booking demand data.</p>
+      <p>A machine learning model monitoring system using hotel booking demand data.</p>
       <ul>
         <li>Model performance monitoring</li>
         <li>Data drift investigation</li>
         <li>Model degradation analysis</li>
+        <li>Model evaluation and monitoring</li>
       </ul>
-      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Machine%20Learning-6A5ACD?style=flat-square" alt="Machine Learning"/> <img src="https://img.shields.io/badge/Data%20Analysis-6A5ACD?style=flat-square" alt="Data Analysis"/> <img src="https://img.shields.io/badge/MLOps-6A5ACD?style=flat-square" alt="MLOps"/></p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Machine%20Learning-6A5ACD?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Data%20Analysis-6A5ACD?style=flat-square"/>
+        <img src="https://img.shields.io/badge/MLOps-6A5ACD?style=flat-square"/>
+      </p>
     </td>
   </tr>
+
   <tr>
     <td width="50%" valign="top">
       <h3 align="center">🎬 Movie Review Sentiment Analysis</h3>
-      <p>Classifies movie reviews by sentiment using an RNN.</p>
+      <p>Classifies movie reviews into positive and negative sentiments using deep learning.</p>
       <ul>
-        <li>Dataset and text preprocessing</li>
-        <li>RNN model development</li>
-        <li>Training and evaluation</li>
+        <li>Dataset collection and text preprocessing</li>
+        <li>RNN/LSTM model development</li>
+        <li>Model training and evaluation</li>
+        <li>Sentiment prediction</li>
       </ul>
-      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/> <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras"/> <img src="https://img.shields.io/badge/RNN-6A5ACD?style=flat-square" alt="RNN"/> <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white" alt="Google Colab"/></p>
-      <p><a href="https://github.com/anilreddy-043/Deep_Learning_Practicals-/tree/main/Movie_Review_Sentiment_Analysis_LSTM"><img src="https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Code"/></a></p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/>
+        <img src="https://img.shields.io/badge/LSTM-6A5ACD?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white"/>
+      </p>
+      <p>
+        <a href="https://github.com/anilreddy-043/Deep_Learning_Practicals-/tree/main/Movie_Review_Sentiment_Analysis_LSTM">
+          <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
+        </a>
+      </p>
     </td>
+
     <td width="50%" valign="top">
-      <h3 align="center">♻️ Waste Wise AI <sub>In development</sub></h3>
-      <p>AI-powered waste management and inventory analysis.</p>
+      <h3 align="center">♻️ WasteWise AI <sub>In Development</sub></h3>
+      <p>An AI-powered waste management and inventory analysis application.</p>
       <ul>
         <li>Demand forecasting</li>
         <li>Expiry risk prediction</li>
         <li>Waste reduction recommendations</li>
+        <li>Inventory monitoring</li>
       </ul>
-      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Machine%20Learning-6A5ACD?style=flat-square" alt="Machine Learning"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React"/> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL"/></p>
-      <p><a href="https://github.com/anilreddy-043/WasteWise_AI"><img src="https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Code"/></a></p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Machine%20Learning-6A5ACD?style=flat-square"/>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white"/>
+        <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square"/>
+      </p>
+      <p>
+        <a href="https://github.com/anilreddy-043/WasteWise_AI">
+          <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
+        </a>
+      </p>
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <a href="https://github.com/chavansantosh/Data-Science-Projects"><img src="https://img.shields.io/badge/Data%20Science%20Projects-0E75B6?style=for-the-badge&logo=github&logoColor=white" alt="Data Science Projects"/></a>
-  <a href="https://github.com/chavansantosh/Data-Analysis-Project"><img src="https://img.shields.io/badge/Data%20Analysis%20Projects-0E75B6?style=for-the-badge&logo=github&logoColor=white" alt="Data Analysis Projects"/></a>
-  <a href="[https://github.com/chavansantosh/python_daily_task](https://github.com/anilreddy-043/Python_daily_task)"><img src="https://img.shields.io/badge/Python%20Daily%20Tasks-0E75B6?style=for-the-badge&logo=github&logoColor=white" alt="Python Daily Tasks"/></a>
-  <a href="https://github.com/chavansantosh/python-it-lab"><img src="https://img.shields.io/badge/Python%20IT%20Lab-0E75B6?style=for-the-badge&logo=github&logoColor=white" alt="Python IT Lab"/></a>
-</p>
+---
 
+<h2 align="center">📚 Explore More Projects</h2>
+
+<p align="center">
+  <a href="https://github.com/anilreddy-043">
+    <img src="https://img.shields.io/badge/All%20My%20Projects-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://github.com/anilreddy-043/Python_daily_task">
+    <img src="https://img.shields.io/badge/Python%20Daily%20Tasks-0E75B6?style=for-the-badge&logo=python&logoColor=white"/>
+  </a>
+  <a href="https://github.com/anilreddy-043/Deep_Learning_Practicals-">
+    <img src="https://img.shields.io/badge/Deep%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+  </a>
+</p>
 <h2 align="center">🛠️ Tech Stack</h2>
 
 <table align="center">
